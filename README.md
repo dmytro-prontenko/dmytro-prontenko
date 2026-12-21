@@ -3,6 +3,9 @@ I am a Frontend Developer, well versed in  HTML/CSS/JS/React/Redux.
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dmytro-prontenko&theme=tokyonight" alt="mystreak"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dmytro-prontenko&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" /> 
+<!-- u8views:start -->
+[![dmytro-prontenko profile views](https://u8views.com/api/v1/github/profiles/136347904/views/day-week-month-total-count.svg)](https://u8views.com/github/dmytro-prontenko)
+<!-- u8views:end -->
 <img src="https://www.codewars.com/users/dmytro-prontenko/badges/small" alt="mystreak"/>
 
 [<img src="https://img.shields.io/badge/Proniman-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white">](https://t.me/Proniman)
